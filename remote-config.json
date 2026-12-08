@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "ads": {
+    "interstitialFromPracticeRound": 4,
+    "interstitialCooldownSec": 90,
+    "interstitialInFirstSession": false,
+    "firstSessionMinutes": 5,
+    "bannerScreens": [
+      "home",
+      "stats",
+      "aviary",
+      "shop"
+    ],
+    "appOpenMinGapHours": 4,
+    "appOpenInFirstSession": false,
+    "offerRemoveAdsAfter": 3,
+    "rewardedDoubleFeathers": true
+  }
+}
